@@ -1,3 +1,6 @@
+// Desert Viper
+
+
 
 import os
 import pandas as pd
@@ -103,7 +106,10 @@ plt.legend()
 plt.grid(True)
 plt.tight_layout()
 plt.savefig(os.path.join(output_dir, "object_counts.png"), dpi=150)
-plt.close()
+plt.close() 
+
+
+
 
 print("\nAnalysis completed successfully.")
 print("Summary saved to:", summary_file)
