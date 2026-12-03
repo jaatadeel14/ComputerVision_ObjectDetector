@@ -1,4 +1,3 @@
-
 import cv2
 import time
 import csv
@@ -226,9 +225,6 @@ def main():
         cv2.destroyAllWindows()
         print("Pipeline stopped.")
         print("Performance log saved to:", log_file)
-
-
-
 if __name__ == "__main__":
     main()
 
